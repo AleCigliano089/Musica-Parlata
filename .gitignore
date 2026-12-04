@@ -8,4 +8,23 @@
 /dataSources.local.xml
 # Editor-based HTTP Client requests
 /httpRequests/
+# Editor e sistema operativo
+.vscode/
 .idea/
+.DS_Store
+Thumbs.db
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+.pytest_cache/
+.ruff_cache/
+# Ambienti virtuali
+.venv/
+venv/
+# Asset pesanti e binari locali
+assets/soundfonts/*.sf2
+assets/soundfonts/*.sf3
+bin/
